@@ -1,0 +1,14 @@
+# Data yang dibuat saat EMBAK3 dijalankan dari akar repositori.
+/materials/
+/uploads/
+/secret.env
+/laporan-privat/
+
+# Data runtime saat server dijalankan dari direktori backend.
+/backend-vulnerable/materials/
+/backend-vulnerable/uploads/
+/backend-vulnerable/secret.env
+/backend-remediation/laporan-privat/
+
+# Salinan lokal berkas uji unggah.
+/upload-test.pdf
